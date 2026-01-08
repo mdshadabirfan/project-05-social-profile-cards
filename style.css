@@ -1,0 +1,101 @@
+@font-face {
+    font-family: HLight;
+    src: url(./HelveticaNowDisplay-Light.woff2);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background: #1a1a1a;
+    color: #fafafa;
+    overflow-x: hidden;
+    font-family: HLight;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: #D5C6FF;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.card{
+    width: 230px;
+    height: 300px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    border-bottom: 5px solid #26235C;
+    padding: 0px 10px;
+}
+#sNo{
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    background-color: #26235C;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    color: #F7DF1E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+}
+img{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+img:hover{
+  transform: scale(1.1)
+}
+.card h1{
+    font-size: 20px;
+    font-weight: 600;
+    color: #252525;
+    cursor: pointer;
+}
+.card h6{
+    font-size: 15px;
+    font-weight: 500;
+    color: #26235C;
+    margin-bottom: 15px;
+}
+.card p{
+    font-size: 13px;
+    color: #252525;
+    margin-bottom: 15px;
+}
+.card button{
+    background-color: #26235C;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 200;
+}
+.card button:hover{
+    background-color: #26235cde;
+    color: white;
+}
